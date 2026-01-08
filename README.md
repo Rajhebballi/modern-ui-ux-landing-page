@@ -1,18 +1,99 @@
-# React + Vite
+# Modern UI/UX Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive UI/UX landing page built using **React** and **Vite**, focused on clean design, smooth layout, and reusable components.  
+This project demonstrates modern frontend development practices and UI structuring.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## React Compiler
+- **React.js**
+- **Vite**
+- **JavaScript (ES6+)**
+- **CSS / Modern UI Styling**
+- **Responsive Design**
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Modern and clean UI/UX design
+- Fully responsive layout
+- Reusable React components
+- Fast development and build using Vite
+- Optimized project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Project Structure
+
+modern-ui-ux-landing-page/
+├── src/
+│ ├── components/
+│ ├── assets/
+│ ├── App.jsx
+│ └── main.jsx
+├── public/
+├── index.html
+├── package.json
+└── vite.config.js
+
+
+---
+
+## 🛠️ Getting Started
+
+Follow these steps to run the project locally:
+
+### 1️⃣ Clone the repository
+git clone https://github.com/<your-username>/modern-ui-ux-landing-page.git
+2️⃣ Navigate to the project folder
+cd modern-ui-ux-landing-page
+3️⃣ Install dependencies
+bash
+Copy code
+npm install
+4️⃣ Start the development server
+
+npm run dev
+The application will run on:
+
+http://localhost:5173
+📦 Build for Production
+
+npm run build
+To preview the production build:
+
+npm run preview
+📸 Screenshots
+Add screenshots here if available
+
+📌 Purpose
+This project is created for:
+
+Practicing modern React UI development
+
+Showcasing frontend skills
+
+Portfolio and learning purposes
+
+👤 Author
+Rajneesh Hebballi
+Frontend / Cloud / DevOps Enthusiast
+
+📄 License
+This project is open-source and available under the MIT License.<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5b121a40-a0b8-4fb6-b5e1-18e0762b82f0" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6aac5901-e78c-4015-9710-0428e003fc48" />
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7e72ff03-26b9-494b-a2f9-795ba8dad3eb" />
+
+
+
+
+
+
+
+
+
+
+
